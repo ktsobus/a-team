@@ -1,0 +1,4 @@
+interface:
+  display_name: "Impasto Wallpaper"
+  short_description: "Turn wallpapers into rich impasto paintings"
+  default_prompt: "Use $impasto-wallpaper to repaint this wallpaper in the bundled impasto style, preserving its content and composition."
